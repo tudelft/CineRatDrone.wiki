@@ -13,17 +13,17 @@ Frame assembly: See pictures https://www.team-blacksheep.com/products/prod:ciner
 - _Raspberry Pi Zero 2W_
 - _Bottomplate_ (can be a baseplate, topplate or any plate with some holes for the mounting, just to protect the pi)
 - 4x long M3 bolts that screw the bottom plate and the pi mounting bracket onto the standoffs
-[[../blob/master/Images/StackSideView.png|image]]
+[[../blob/main/Images/StackSideView.png|image]]
 Front --> 
 
 **For awareness, we will be mounting the propellers in an "inwards" configuration:**
-[[../blob/master/Images/inwards.png|image]]
+[[../blob/main/Images/inwards.png|image]]
 
 Bottom views:
-[[../blob/master/Images/StackBottomView.png|image]]
+[[../blob/main/Images/StackBottomView.png|image]]
 <-- Front
 
-[[../blob/master/Images/StackBottomViewRPi.png|image]]
+[[../blob/main/Images/StackBottomViewRPi.png|image]]
 <-- Front
 
 ### Wiring
@@ -33,10 +33,10 @@ Bottom views:
 #### ESC
 
 Top view:
-[[../blob/master/Images/StackTopView.png|image]]
+[[../blob/main/Images/StackTopView.png|image]]
 Front -->
 
-[[../blob/master/Images/FCTopSchematic.png|image]]
+[[../blob/main/Images/FCTopSchematic.png|image]]
 
 I'm using an Aikon AK32 4-in-1 35A (the closest official documentation in here: https://www.aikon-electronics.com/index.php?id=28).
 
@@ -57,7 +57,7 @@ Both the Mateksys and the Aikon use tiny JST-SH-8Pin connectors to communicate. 
 
 #### SBUS receiver
 
-[[../blob/master/Images/RX.png|image]]
+[[../blob/main/Images/RX.png|image]]
 
 I'm using the FrSky R-XSR EU LBT ACCESS for most of my builds. You need to update the firmware though, so they work with the EU EdgeTX/OpenTX RCs. You can ask Erik about that, I've never done it myself.
 
@@ -85,13 +85,13 @@ A ground-station laptop connects to the Raspberry Pi via Wifi.
 ###### GPIOs
 
 All of the functions require 6 GPIOs and conveniently these are all in one row. So you can get away with only soldering a 12pin 90degree male header onto the PI, like so (note that this picture only shows 9pins and only the UART connection, but I recommend soldering 12 pins):
-[[../blob/master/Images/RPi_on_5inch.png|image]]
+[[../blob/main/Images/RPi_on_5inch.png|image]]
 
 You can then either grab a 10 or 12pin Dupont connector housing and crimp AWG 28 wire or just use a solder-type female 10 pin header:
-[[../blob/master/Images/DupontVsJumper.png|image]]
+[[../blob/main/Images/DupontVsJumper.png|image]]
 Left: DuPont housing, Right: Female pin header. Both are in a box in the rack next to the soldering station at the MAVLab
 
-[[../blob/master/Images/RPi_vs_Matek.png|image]]
+[[../blob/main/Images/RPi_vs_Matek.png|image]]
 Left: RPi pinout. Right: Matek. 
 
 | Raspberry Pi Zero 2W | Matek H743 SLIM V3 | Note                                                                            |
@@ -110,7 +110,7 @@ You can just use a micro-USB to USB-C cable to connect RPi to Matek. They are su
 - The USB interface of the Matek seems isolated somehow, so I also wired Ground and Vbus, in addition to the data D+/D-. However, Vbus may not be necessary as I may have messed up something else that made it not work before.
 - NOTE: if still want to use the USB-C port of the Matek normally to connect to your PC, then you need to either power-down the Raspberry, or remove the connection. On the Raspberry Pi side of the cable, I kept the USB-micro connector for this purpose, but it's bulky...
 
-[[../blob/master/Images/RPi_backside.png|image]]
+[[../blob/main/Images/RPi_backside.png|image]]
 Backside of the PI
 
 | Raspberry Pi Zero 2W | Matek H743 SLIM V3 | Color | Note              |
@@ -122,13 +122,13 @@ Backside of the PI
 
 #### SD card for blackbox logging (optional)
 
-1. See list of known-good cards in [[../blob/master/CineRat -- 02 Parts List and 3D prints]].
-2. See warnings and procedures in [[../blob/master/CineRat -- 04 Software Installation and Setup#Optional -- INDIflight blackbox for logs]].
+1. See list of known-good cards in [[CineRat -- 02 Parts List and 3D prints]].
+2. See warnings and procedures in [[CineRat -- 04 Software Installation and Setup#Optional -- INDIflight blackbox for logs]].
 
 #### Beeper (optional)
 
 I used an active beeper from Kiwi Electronics (https://www.kiwi-electronics.com/en/grove-piezo-buzzer-active-buzzer-2033), but it's not really the right one. This one would likely have been better (https://www.kiwi-electronics.com/en/piezo-buzzer-active-11258). 
-[[../blob/master/Images/BuzzerZoom.png|image]]
+[[../blob/main/Images/BuzzerZoom.png|image]]
 
 | Active Buzzer | Matek H743 SLIM V3 | Color  |
 | ------------- | ------------------ | ------ |
@@ -150,7 +150,7 @@ See picture below as well
 
 
 ### Full wiring picture of Matek
-[[../blob/master/Images/FCTopViewZoom.png|image]]
+[[../blob/main/Images/FCTopViewZoom.png|image]]
 <-- Front
 
 
