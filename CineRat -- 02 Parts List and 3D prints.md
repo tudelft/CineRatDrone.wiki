@@ -49,15 +49,15 @@ Find STL and Gcode below.
 
 | Part                | Amount           | STL | Note                                                                            |
 | ------------------- | ---------------- | --- | ------------------------------------------------------------------------------- |
-| RPi Mouting         | 1                | [PiAdaptorV17.stl](CineRatSTL/PiAdaptorV17.stl "ALT TEXT")  |                                                                                 |
-| Optitrack Clip 8mm  | 2                | [OptitrackClip8mmV3.stl](CineRatSTL/OptitrackClip8mmV3.stl "ALT TEXT")    | For cable management and bottom side optitrack mounting (use spherical markers) |
-| Optitrack Clip 10mm | 2                | [OptitrackClip10mmV3.stl](CineRatSTL/OptitrackClip10mmV3.stl "ALT TEXT")    | Idem                                                                            |
-| Optitrack Motor     | 3 or 4           | [OptitrackMotorM5v4.stl](CineRatSTL/OptitrackMotorM5v4.stl "ALT TEXT")    | Mounts onto M5 nuts of the motors and can be covered in reflective tape         |
-| Bad idea: Optitrack Top      | 2 and 2 symmetry | [OptitrackTopV2.stl](CineRatSTL/OptitrackTopV2.stl "ALT TEXT")|  |
-| Optitrack Front      | 1 | [OptitrackFrontV3.stl](CineRatSTL/OptitrackFrontV3.stl "ALT TEXT")|  |
-| Optitrack Front with Camera Mount      | 1 | [OptitrackFrontCamV2.stl](CineRatSTL/OptitrackFrontCamV2.stl "ALT TEXT")|  |
-| Bumper Front        | 1 and 1 x-symmetry | [BumperFrontLeftV2.stl](CineRatSTL/BumperFrontLeftV2.stl "ALT TEXT")   |  |
-| Bumper Rear         | 1 and 1 x-symmetry | [BumperFrontRightV2.stl](CineRatSTL/BumperFrontRightV2.stl "ALT TEXT")    |   |
+| RPi Mouting         | 1                | [PiAdaptorV17.stl](../blob/master/CineRatSTL/PiAdaptorV17.stl "ALT TEXT")  |                                                                                 |
+| Optitrack Clip 8mm  | 2                | [OptitrackClip8mmV3.stl](../blob/master/CineRatSTL/OptitrackClip8mmV3.stl "ALT TEXT")    | For cable management and bottom side optitrack mounting (use spherical markers) |
+| Optitrack Clip 10mm | 2                | [OptitrackClip10mmV3.stl](../blob/master/CineRatSTL/OptitrackClip10mmV3.stl "ALT TEXT")    | Idem                                                                            |
+| Optitrack Motor     | 3 or 4           | [OptitrackMotorM5v4.stl](../blob/master/CineRatSTL/OptitrackMotorM5v4.stl "ALT TEXT")    | Mounts onto M5 nuts of the motors and can be covered in reflective tape         |
+| Bad idea: Optitrack Top      | 2 and 2 symmetry | [OptitrackTopV2.stl](../blob/master/CineRatSTL/OptitrackTopV2.stl "ALT TEXT")|  |
+| Optitrack Front      | 1 | [OptitrackFrontV3.stl](../blob/master/CineRatSTL/OptitrackFrontV3.stl "ALT TEXT")|  |
+| Optitrack Front with Camera Mount      | 1 | [OptitrackFrontCamV2.stl](../blob/master/CineRatSTL/OptitrackFrontCamV2.stl "ALT TEXT")|  |
+| Bumper Front        | 1 and 1 x-symmetry | [BumperFrontLeftV2.stl](../blob/master/CineRatSTL/BumperFrontLeftV2.stl "ALT TEXT")   |  |
+| Bumper Rear         | 1 and 1 x-symmetry | [BumperFrontRightV2.stl](../blob/master/CineRatSTL/BumperFrontRightV2.stl "ALT TEXT")    |   |
 
 #### Print instructions
 
@@ -72,6 +72,6 @@ For the BambuLabs X1 I made some gcode that should be plug-and-pray.
 
 | Part               | Printer               | Estimated Time     | File                                                                    |
 | ------------------ | --------------------- | ------------------ | ----------------------------------------------------------------------- |
-| All parts          | Bambu Labs at MAVLAB  | 1:30h              | [BambuLabs_CineRatBumpers.3mf](CineRatGcode/BambuLabs_CineRatBumpers.3mf "ALT TEXT")                           |
-| All parts except bumpers          | Bambu Labs at MAVLAB  | 0:50h              | [BambuLabs_CineRatNoBumpers.3mf](CineRatGcode/BambuLabs_CineRatNoBumpers.3mf "ALT TEXT")                           |
+| All parts          | Bambu Labs at MAVLAB  | 1:30h              | [BambuLabs_CineRatBumpers.3mf](../blob/master/CineRatGcode/BambuLabs_CineRatBumpers.3mf "ALT TEXT")                           |
+| All parts except bumpers          | Bambu Labs at MAVLAB  | 0:50h              | [BambuLabs_CineRatNoBumpers.3mf](../blob/master/CineRatGcode/BambuLabs_CineRatNoBumpers.3mf "ALT TEXT")                           |
 
