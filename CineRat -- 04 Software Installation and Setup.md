@@ -126,24 +126,24 @@ Flashing over SWD is faster and more convenient. Also it doesn't require any USB
 
 ### INDIflight setup
 
-For the MATEK743 on the CineRat, you can just load the file [BTFL_cli_20240314_MATEKH743_CineRat.txt](../blob/main/CineRatSTL/BTFL_cli_20240314_MATEKH743_CineRat.txt "ALT TEXT") in the `Presets` tab of the configurator, after loading the "Custom defaults" if prompted. If you are not prompted when connecting the configurator, click "Reset Settings" in the Setup page before loading in the preset file, just to be sure. This should make your quad identical to my quad.
+For the MATEK743 on the CineRat, you can just load the file [BTFL_cli_20240314_MATEKH743_CineRat.txt](https://github.com/tudelft/CineRatDrone/blob/main/CineRatSTL/BTFL_cli_20240314_MATEKH743_CineRat.txt "ALT TEXT") in the `Presets` tab of the configurator, after loading the "Custom defaults" if prompted. If you are not prompted when connecting the configurator, click "Reset Settings" in the Setup page before loading in the preset file, just to be sure. This should make your quad identical to my quad.
 
 For verification and for configuring other flight controllers, here are some screenshots:
 
 #### Ports
-[[../blob/main/Images/01_Port.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/01_Port.png|image]]
 Note: "PI" will not show up if you are using Betaflight Configurator. If you loaded the preset file then it should still be configured, however, even if it doesn't show. GPS is optional, smartport telemetry is also optional.
 
 #### Configuration
-[[../blob/main/Images/02_Configuration.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/02_Configuration.png|image]]
 Beeper configuration to taste. If you use PID loop frequency (also INDI loop frequency) higher than 2kHz, check CPU load in CLI using command `tasks` and also reduce the Blackbox logging divider in the Blackbox tab (otherwise blackbox will also log faster).
 
 #### Power & Batter 
-[[../blob/main/Images/03_Power.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/03_Power.png|image]]
 Amp scale unverified, probably inaccurate.
 
 #### Failsafe
-[[../blob/main/Images/04_Failsafe.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/04_Failsafe.png|image]]
 Stage 2 guard time 0.5 is pretty low, but i'd like to be more safe than sorry.
 
 #### PID tuning
@@ -152,30 +152,30 @@ A couple of parameters here also affect INDIflight:
 	- Throttle and Motor Settings
 		- Motor Output Limit
 		- Thrust Linearization
-		[[../blob/main/Images/05_PID.png|image]]
+		[[https://github.com/tudelft/CineRatDrone/blob/main/Images/05_PID.png|image]]
 - Rateprofile Settings
 	- All are relevant, if flying in acro mode. None are relevant in any other mode.
 	- Set to taste, otherwise leave Betaflight default ("actual" rates)
 - Filter Settings
 	- All are relevant for INDI flight. I'm using quite low cutoff values for now, feel free to experiment
-		[[../blob/main/Images/06_Filter.png|image]]
+		[[https://github.com/tudelft/CineRatDrone/blob/main/Images/06_Filter.png|image]]
 
 #### INDI
 has no effect for now
 
 #### Receiver
-[[../blob/main/Images/07_Reciever.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/07_Reciever.png|image]]
 
 #### Modes
-[[../blob/main/Images/08_Modes.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/08_Modes.png|image]]
 I'm using PREARM for added safety.
 
 #### Adjustments --> nothing to see here
 #### GPS
-[[../blob/main/Images/09_GPS.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/09_GPS.png|image]]
 
 #### Motors
-[[../blob/main/Images/10_Motors.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/10_Motors.png|image]]
 NOTE: **remove all propellers** and check ordering and direction of the motors (see preflight checklists)
 
 #### OSD --> nothing to see here
@@ -183,7 +183,7 @@ NOTE: **remove all propellers** and check ordering and direction of the motors (
 #### Sensors --> nothing to see here
 #### Tethered Logging --> nothing to see here
 #### Blackbox
-[[../blob/main/Images/11_Blackbox.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/11_Blackbox.png|image]]
 Logging above 500Hz may be spotty. You can try reducing the load by de-selecting some data. Non-critical data is e.g. GPS, Magneto, Battery, EKF, PID, setpoint, debug, RSSI, RC (if not flying manual), position (if not flying with position). 
 
 See list of known-good SD cards in [[CineRat -- 02 Parts List and 3D prints]] and instructions at [[#Optional -- INDIflight blackbox for logs]].
@@ -193,16 +193,16 @@ See list of known-good SD cards in [[CineRat -- 02 Parts List and 3D prints]] an
 Only covering EdgeTX remote with FrSky R-XSR receiver here:
 
 Create a new model and setup channels and switches as shown below. This is pretty close to the "Paparazzi" model found on some RCs in the MAVLAB, so that should be copied when setting up the new model.
-[[../blob/main/Images/RC_01_Setup.png|image]]
-[[../blob/main/Images/RC_02_Setup.png|image]]
-[[../blob/main/Images/RC_03_Mixes.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/RC_01_Setup.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/RC_02_Setup.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/RC_03_Mixes.png|image]]
 (CH1 Ail not shown, same as CH2 Ele). Make sure to select sticks marked by the symbol in front on Ele, Thr and Rud, and not inputs marked by "I". Also make sure to invert SF, SE and SC (as shown by the `-` signs)
 
-[[../blob/main/Images/RC_04_Outputs.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/RC_04_Outputs.png|image]]
 (CH8 not shown, same as CH7)
 
 If you connected and enabled smartport telemetry, make sure you have bound your RC to the receiver. Then, in Telemtry (page 10), click detect sensors. Then in DISPLAY:
-[[../blob/main/Images/RC_05_Display.png|image]]
+[[https://github.com/tudelft/CineRatDrone/blob/main/Images/RC_05_Display.png|image]]
 
 
 ## Optional -- INDIflight blackbox for logs
